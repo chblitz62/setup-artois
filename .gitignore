@@ -1,0 +1,27 @@
+# Archives
+*.zip
+*.tar.gz
+*.tar.bz2
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.backup
+*~
+
+# Dossiers de travail
+tmp/
+temp/
+
+# Logs
+*.log
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers spécifiques aux éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo

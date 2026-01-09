@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portail Facile - Artois</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+        }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            margin: 0; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            min-height: 100vh;
+            background-size: cover;
+            background-position: center;
+            transition: background-image 0.5s ease-in-out;
+            background-color: #f0f2f5;
+        }
+        .overlay {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            max-width: 900px;
+            width: 95%;
+            text-align: center;
+        }
+        h1 { color: var(--primary); margin-bottom: 5px; }
+        .subtitle { color: #666; margin-bottom: 25px; }
+        
+        .selection-area {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+        
+        select {
+            padding: 12px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: 2px solid var(--accent);
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 25px;
+            display: none; /* Caché au début */
+        }
+
+        .btn-link {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: white;
+            color: var(--primary);
+            text-decoration: none;
+            border-radius: 12px;
+            border: 2px solid #eee;
+            transition: all 0.2s;
+            font-weight: bold;
+        }
+        .btn-link:hover {
+            border-color: var(--accent);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .icon { font-size: 30px; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="overlay">
+    <h1>Bonjour !</h1>
+    <p class="subtitle">Choisissez votre ville pour accéder à vos services :</p>
+
+    <div class="selection-area">
+        <div>
+            <label>Secteur Lens-Liévin</label>
+            <select id="select-call" onchange="updateView(this, 'CALL')">
+                <option value="">-- Choisir une ville --</option>
+                </select>
+        </div>
+        <div>
+            <label>Secteur Hénin-Carvin</label>
+            <select id="select-cahc" onchange="updateView(this, 'CAHC')">
+                <option value="">-- Choisir une ville --</option>
+                </select>
+        </div>
+    </div>
+
+    <div id="links-container" class="links-grid">
+        <a id="link-ville" href="#" target="_blank" class="btn-link">
+            <span class="icon">🏠</span> Ma Mairie
+        </a>
+        <a id="link-agglo" href="#" target="_blank" class="btn-link">
+            <span class="icon">🏢</span> Mon Agglo
+        </a>
+        <a href="https://www.caf.fr/allocataires/caf-du-pas-de-calais" target="_blank" class="btn-link">
+            <span class="icon">👨‍👩‍👧</span> Ma CAF
+        </a>
+        <a href="https://www.francetravail.fr" target="_blank" class="btn-link">
+            <span class="icon">💼</span> France Travail
+        </a>
+    </div>
+</div>
+
+<script>
+    // 1. Remplacez cette URL par l'URL RAW de votre dossier Git
+    const gitBaseUrl = "https://raw.githubusercontent.com/VOTRE_NOM/VOTRE_DEPOT/main/photos/";
+
+    const villesCALL = [
+        { name: "Lens", url: "https://www.villedelens.fr", img: "lens.jpg" },
+        { name: "Liévin", url: "https://www.lievin.fr", img: "lievin.jpg" },
+        { name: "Avion", url: "https://www.ville-avion.fr", img: "avion.jpg" },
+        { name: "Fouquières-Lez-Lens", url: "https://fouquieres.fr/", img: "fouquieres.jpg"},
+        { name: "Méricourt", url: "https://www.mairie-mericourt.fr",img: "mericourt.jpg" },
+        { name: "Sallaumines", url: "https://www.ville-sallaumines.fr", img: "sallaumines.jpg" }
+        // Ajoutez les 36 communes ici...
+    ];
+
+    const villesCAHC = [
+        { name: "Hénin-Beaumont", url: "https://www.henin-beaumont.fr", img: "henin.jpg" },
+        { name: "Carvin", url: "https://www.carvin.fr", img: "carvin.jpg" },
+        { name: "Courrières", url: "https://www.ville-courrieres.fr", img: "courrieres.jpg" },
+        { name: "Oignies", url: "https://www.oignies.fr", img: "oignies.jpg" }
+        // Ajoutez les 14 communes ici...
+    ];
+
+    // Remplissage automatique des listes
+    function populate(id, list) {
+        const select = document.getElementById(id);
+        list.forEach(v => {
+            let opt = document.createElement("option");
+            opt.value = JSON.stringify(v);
+            opt.innerHTML = v.name;
+            select.appendChild(opt);
+        });
+    }
+
+    populate("select-call", villesCALL);
+    populate("select-cahc", villesCAHC);
+
+    function updateView(selectElement, type) {
+        if (!selectElement.value) return;
+        
+        const ville = JSON.parse(selectElement.value);
+        
+        // Mise à jour du fond d'écran (via Git)
+        document.body.style.backgroundImage = `url('${gitBaseUrl}${ville.img}')`;
+        
+        // Mise à jour des liens
+        document.getElementById('link-ville').href = ville.url;
+        document.getElementById('link-agglo').href = (type === 'CALL') ? "https://www.agglo-lenslievin.fr" : "https://www.agglo-henincarvin.fr";
+        
+        // Affichage de la grille
+        document.getElementById('links-container').style.display = "grid";
+
+        // Réinitialise l'autre menu pour éviter la confusion
+        const otherId = (type === 'CALL') ? 'select-cahc' : 'select-call';
+        document.getElementById(otherId).selectedIndex = 0;
+    }
+</script>
+
+</body>
+</html>

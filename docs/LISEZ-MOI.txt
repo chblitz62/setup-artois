@@ -1,0 +1,174 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║           📦 PACK DE CONFIGURATION LINUX MINT ARTOIS             ║
+║                                                                   ║
+║              Pour les territoires de Lens-Liévin                 ║
+║                   et Hénin-Carvin                                ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+🎯 QU'EST-CE QUE C'EST ?
+
+Ce pack contient tous les outils nécessaires pour configurer 
+facilement Linux Mint XFCE avec :
+
+✅ Firefox configuré avec vos favoris locaux (mairie, agglo)
+✅ Accès rapide aux services (CAF, CPAM, France Travail...)
+✅ Fond d'écran en diaporama avec photos du territoire
+✅ Portail web local pour naviguer facilement
+✅ Guide utilisateur complet en français
+
+═══════════════════════════════════════════════════════════════════
+
+🚀 COMMENT COMMENCER ?
+
+📌 POUR LES UTILISATEURS (débutants)
+
+1. Décompressez ce fichier ZIP sur votre Bureau
+2. Ouvrez le dossier créé
+3. Double-cliquez sur "install.sh"
+4. Suivez les instructions à l'écran
+5. Choisissez "Configuration complète" (option 1)
+
+💡 C'est tout ! Le script fait le reste automatiquement.
+
+📌 POUR LES ACCOMPAGNATEURS (ateliers numériques)
+
+1. Lisez d'abord le fichier "README.md" (documentation complète)
+2. Consultez "CHECKLIST-ATELIER.md" pour préparer votre atelier
+3. Imprimez "AIDE-MEMOIRE.txt" pour chaque participant
+4. Testez sur une machine avant l'atelier
+5. Utilisez "test-config.sh" pour vérifier les installations
+
+═══════════════════════════════════════════════════════════════════
+
+📂 CONTENU DU PACK
+
+🔧 Scripts principaux
+   • install.sh          → Installation initiale
+   • setup-artois.sh     → Configuration interactive
+   • test-config.sh      → Vérification de l'installation
+
+📖 Documentation
+   • README.md                → Documentation complète
+   • DEMARRAGE-RAPIDE.md      → Guide de démarrage
+   • COMMUNES.md              → Liste des communes et services
+   • CHECKLIST-ATELIER.md     → Pour animateurs d'ateliers
+   • AIDE-MEMOIRE.txt         → À imprimer pour participants
+
+🌐 Fichier web
+   • index.html          → Portail local personnalisable
+
+═══════════════════════════════════════════════════════════════════
+
+❓ QUESTIONS FRÉQUENTES
+
+Q: Faut-il une connexion Internet ?
+R: Oui, pour installer les outils complémentaires. Mais la 
+   configuration Firefox et le diaporama fonctionnent hors ligne.
+
+Q: Ça fonctionne sur quelles versions de Linux ?
+R: Optimisé pour Linux Mint XFCE, mais fonctionne aussi sur 
+   Ubuntu, Debian et dérivés.
+
+Q: C'est gratuit ?
+R: Oui, complètement gratuit et libre d'utilisation !
+
+Q: Puis-je l'adapter à ma commune ?
+R: Oui ! Modifiez le fichier setup-artois.sh pour ajouter 
+   votre commune ou votre territoire.
+
+Q: Et si j'ai un problème ?
+R: 1) Consultez le README.md
+   2) Exécutez test-config.sh pour diagnostiquer
+   3) Contactez votre accompagnateur numérique
+
+═══════════════════════════════════════════════════════════════════
+
+🎓 UTILISATION EN ATELIER
+
+Durée recommandée : 2h30
+• 45 min : Installation et configuration
+• 30 min : Formation Firefox
+• 30 min : Découverte de Linux
+• 15 min : Personnalisation
+• 30 min : Questions/Réponses
+
+Nombre de participants : 6-12 max (pour un bon accompagnement)
+
+Matériel nécessaire :
+• 1 ordinateur par participant (Linux Mint installé)
+• 3-4 clés USB avec le pack
+• Connexion Internet
+• Vidéoprojecteur (recommandé)
+
+═══════════════════════════════════════════════════════════════════
+
+🔧 DÉPANNAGE RAPIDE
+
+Problème : Le script ne se lance pas
+Solution : chmod +x install.sh puis ./install.sh
+
+Problème : Firefox ne se configure pas
+Solution : Lancez Firefox une fois, fermez-le, relancez le script
+
+Problème : Pas d'icône sur le Bureau
+Solution : Ré-exécutez install.sh
+
+Problème : Le diaporama ne démarre pas
+Solution : Ajoutez au moins 1 photo dans ~/Images/Fonds-Artois/
+
+═══════════════════════════════════════════════════════════════════
+
+📞 SUPPORT ET CONTACT
+
+🌐 Ressources en ligne
+• Forum Linux Mint : https://forums.linuxmint.com
+• Documentation : https://linuxmint-installation-guide.readthedocs.io/fr/
+
+📧 Contact local
+Association : Les Amis de Mandela
+Ville : Avion (Pas-de-Calais)
+
+═══════════════════════════════════════════════════════════════════
+
+📄 LICENCE
+
+Ce pack est fourni gratuitement et librement.
+Vous pouvez :
+✅ L'utiliser pour vos ateliers
+✅ Le modifier pour l'adapter à votre territoire
+✅ Le redistribuer
+
+═══════════════════════════════════════════════════════════════════
+
+🙏 REMERCIEMENTS
+
+Développé dans le cadre de l'accompagnement au logiciel libre
+pour les territoires de Lens-Liévin et Hénin-Carvin.
+
+Un grand merci aux bénévoles et participants qui ont contribué
+à l'amélioration de ce pack.
+
+═══════════════════════════════════════════════════════════════════
+
+🌟 PRÊT À DÉMARRER ?
+
+1. Si vous êtes UTILISATEUR DÉBUTANT :
+   → Lancez install.sh et suivez les instructions
+
+2. Si vous êtes ACCOMPAGNATEUR :
+   → Lisez d'abord README.md et CHECKLIST-ATELIER.md
+
+3. Si vous voulez TESTER :
+   → Après installation, lancez test-config.sh
+
+═══════════════════════════════════════════════════════════════════
+
+Version : 1.0
+Date : Janvier 2026
+Créé par : Les Amis de Mandela - Avion
+
+💚 Bienvenue dans le monde du logiciel libre !
+
+═══════════════════════════════════════════════════════════════════

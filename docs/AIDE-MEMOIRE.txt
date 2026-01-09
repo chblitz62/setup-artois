@@ -1,0 +1,201 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║         AIDE-MÉMOIRE - LINUX MINT XFCE                           ║
+║         Configuration Territoire Artois                          ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 🌐 NAVIGUER SUR INTERNET                                         │
+└───────────────────────────────────────────────────────────────────┘
+
+Ouvrir Firefox
+• Cliquer sur l'icône Firefox dans la barre du bas
+• Ou : Menu > Internet > Firefox
+
+Accéder à mes favoris
+• Cliquer sur l'icône ☰ (3 barres) en haut à droite
+• Choisir "Marque-pages"
+• Mes dossiers :
+  - "Mes Services Locaux" → mairie et agglomération
+  - "Accès aux droits" → CAF, CPAM, France Travail, etc.
+
+Raccourcis clavier utiles
+• Ctrl + T → Nouvel onglet
+• Ctrl + W → Fermer l'onglet
+• Ctrl + Shift + B → Afficher la barre de favoris
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 📁 MES FICHIERS                                                   │
+└───────────────────────────────────────────────────────────────────┘
+
+Ouvrir le gestionnaire de fichiers
+• Icône dossier dans la barre du bas
+• Ou : Menu > Accessoires > Gestionnaire de fichiers
+
+Mes dossiers importants
+📄 Documents → Mes fichiers personnels
+              Guide-Linux-Artois.txt (à lire !)
+              portail-artois.html
+
+⬇️  Téléchargements → Fichiers téléchargés d'Internet
+
+🖼️  Images → Mes photos
+            Fonds-Artois/ (photos pour le fond d'écran)
+
+🖥️  Bureau → Ce qui s'affiche sur mon écran
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 🎨 PERSONNALISATION                                               │
+└───────────────────────────────────────────────────────────────────┘
+
+Changer le fond d'écran
+• Clic droit sur le Bureau > Paramètres du bureau
+• Choisir une image ou un dossier pour diaporama
+
+Ajouter mes photos au diaporama
+1. Ouvrir le dossier Images > Fonds-Artois
+2. Copier mes photos (JPG ou PNG)
+3. Elles apparaîtront automatiquement !
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 📝 APPLICATIONS UTILES                                            │
+└───────────────────────────────────────────────────────────────────┘
+
+Traitement de texte (comme Word)
+• Menu > Bureautique > LibreOffice Writer
+
+Tableur (comme Excel)
+• Menu > Bureautique > LibreOffice Calc
+
+Retouche photo
+• Menu > Graphisme > GIMP
+
+Lecteur vidéo/musique
+• Menu > Son et vidéo > VLC
+
+Email
+• Menu > Internet > Thunderbird
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 🔒 SÉCURITÉ - À RETENIR !                                        │
+└───────────────────────────────────────────────────────────────────┘
+
+✅ Mettre à jour régulièrement
+   • Cliquer sur l'icône bouclier (barre du bas)
+   • Installer les mises à jour proposées
+
+✅ Mots de passe
+   • Un mot de passe différent par site
+   • Au moins 8 caractères, chiffres et lettres
+
+✅ Sites sécurisés
+   • Vérifier le cadenas 🔒 dans la barre d'adresse
+   • Attention aux emails suspects
+
+❌ Ne jamais partager
+   • Mon mot de passe
+   • Mes codes bancaires
+   • Mes identifiants CAF/CPAM
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 🆘 BESOIN D'AIDE ?                                                │
+└───────────────────────────────────────────────────────────────────┘
+
+Sur mon ordinateur
+• Documents > Guide-Linux-Artois.txt
+  (Guide complet en français)
+
+En ligne
+• Forum Linux Mint : forums.linuxmint.com
+• Aide Firefox : support.mozilla.org/fr
+
+Support local
+• Association : _________________________________
+• Téléphone : __________________________________
+• Email : ______________________________________
+• Permanences : ________________________________
+
+Services publics
+• CAF : 0810 25 62 10
+• CPAM : 36 46
+• France Travail : 39 49
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 💡 ASTUCES RAPIDES                                                │
+└───────────────────────────────────────────────────────────────────┘
+
+Installer de nouveaux logiciels (gratuits !)
+• Menu > Administration > Gestionnaire de logiciels
+• Chercher le logiciel
+• Cliquer sur "Installer"
+
+Faire une capture d'écran
+• Touche "Impr écran" du clavier
+• L'image est enregistrée dans Images/
+
+Afficher le Bureau
+• Raccourci : Ctrl + Alt + D
+
+Verrouiller l'écran
+• Menu > Verrouiller l'écran
+• Ou : Ctrl + Alt + L
+
+Éteindre l'ordinateur
+• Menu > Quitter...
+• Choisir "Éteindre"
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 🌐 MES SITES ESSENTIELS                                          │
+└───────────────────────────────────────────────────────────────────┘
+
+Ma commune : ___________________________________________
+
+Mon agglomération : ____________________________________
+
+□ CAF : www.caf.fr
+□ CPAM : www.ameli.fr
+□ France Travail : www.francetravail.fr
+□ Impôts : www.impots.gouv.fr
+□ Service Public : www.service-public.fr
+□ Mon compte formation : www.moncompteformation.gouv.fr
+
+┌───────────────────────────────────────────────────────────────────┐
+│ 📅 PROCHAINS ATELIERS                                            │
+└───────────────────────────────────────────────────────────────────┘
+
+Date : ___________________  Sujet : _________________________
+
+Date : ___________________  Sujet : _________________________
+
+Date : ___________________  Sujet : _________________________
+
+═══════════════════════════════════════════════════════════════════
+
+💚 BIENVENUE DANS LE MONDE DU LOGICIEL LIBRE !
+
+Avec Linux, vous êtes maître de votre ordinateur :
+• Pas de publicité
+• Pas de virus
+• Pas de limitations
+• Tout est gratuit et légal
+
+═══════════════════════════════════════════════════════════════════
+
+Notes personnelles :
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+____________________________________________________________________
+
+═══════════════════════════════════════════════════════════════════
+Version 1.0 - Janvier 2026
+Les Amis de Mandela - Avion
