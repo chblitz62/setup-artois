@@ -350,3 +350,4 @@ Développé dans le cadre de l'accompagnement au logiciel libre pour les territo
 **Version** : 1.0  
 **Date** : Janvier 2026  
 **Auteur** : Les Amis de Mandela - Avion
+# setup-artois
